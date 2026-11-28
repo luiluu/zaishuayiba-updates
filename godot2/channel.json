@@ -1,34 +1,31 @@
 {
  "schema": 1,
  "latest": {
-  "version": "0.04.09",
-  "code": 898,
+  "version": "0.04.10",
+  "code": 899,
   "date": "2026-11-28",
   "notes": [
-   "徐凤年重做：剑一·龙蛇、剑二·并蒂莲、剑三·三斤、剑九·六千里改为战斗中可主动释放的战技；剑九威力最大，但放完当回合不能再行动、下一回合全属性减半；其余技能强度一并重新调整。",
-   "徐凤年 60 级以后可以正常获得经验升级，老存档读档即恢复；九阶基因锁显示为已解开，剑四～剑八显示为被动。",
-   "修正读档后第一场战斗中徐凤年「真·剑九」伤害偏高的问题。",
-   "法宝说明改为显示「法宝等级 当前／本层上限」，不再显示满级数值和「法宝加成」行；吞噬升级时会显示当前等级最低需要吞噬的装备品级。",
-   "技能说明里写不清的随机伤害改为写出实际范围，消耗与实际扣除一致（含战斗中的额外消耗），清掉了过时的旧描述。",
-   "安卓：修复点击地面移动时目的地偏左上、往右走不过去或斜着走的问题。",
-   "修复头顶、云裳天衣存进仓库再取出后消失的问题；之前消失的，读一份那件还在身上、背包或仓库里的存档即可找回。",
-   "背包翻页更流畅（手机推摇杆翻页时尤其明显）。"
+   "深渊商人出现后不再强制打开商店，走过去和他对话就能交易；修正了几张深渊图里商人站在墙里、对不上话的问题；几张原本不出商人的深渊路线图现在也会出现深渊商人。",
+   "装备检索的下拉菜单不再显示不全，可以拖动和滚动。",
+   "推动摇杆时会取消点地移动的目的地，不再被拉回原来点的位置。",
+   "元素之王的赐福掉落范围扩大，并加入保底；头顶也加入了保底。",
+   "五河琴里调整：火力值改为每场战斗重新积累，技能和专属武器的数值相应调整。"
   ]
  },
  "bases": {
   "894": {
    "patch": {
-    "code": 898,
-    "size": 1086320,
-    "sha256": "736c4d15fdc2420608d84c7f0291021647179f300513bc0da4eacb91d8804f30",
+    "code": 899,
+    "size": 1180832,
+    "sha256": "1967a651f1a45810ae1e4abc689b237daf9dff38495790431844e4111ce0f018",
     "urls": [
-     "https://gitee.com/kyoluu/play-again_-xiyou_-kyo/raw/b413bacb8f56692fd6434a7b7a66d1c0b96a1bb6/godot2/patch_894_898.pck",
-     "https://gh-proxy.com/https://raw.githubusercontent.com/luiluu/zaishuayiba-updates/959f9717eb0d257d9d0ec795eecc2ffbb1e35b32/godot2/patch_894_898.pck",
-     "https://cdn.jsdelivr.net/gh/luiluu/zaishuayiba-updates@959f9717eb0d257d9d0ec795eecc2ffbb1e35b32/godot2/patch_894_898.pck",
-     "https://gcore.jsdelivr.net/gh/luiluu/zaishuayiba-updates@959f9717eb0d257d9d0ec795eecc2ffbb1e35b32/godot2/patch_894_898.pck",
-     "https://fastly.jsdelivr.net/gh/luiluu/zaishuayiba-updates@959f9717eb0d257d9d0ec795eecc2ffbb1e35b32/godot2/patch_894_898.pck",
-     "https://testingcf.jsdelivr.net/gh/luiluu/zaishuayiba-updates@959f9717eb0d257d9d0ec795eecc2ffbb1e35b32/godot2/patch_894_898.pck",
-     "https://raw.githubusercontent.com/luiluu/zaishuayiba-updates/959f9717eb0d257d9d0ec795eecc2ffbb1e35b32/godot2/patch_894_898.pck"
+     "https://gitee.com/kyoluu/play-again_-xiyou_-kyo/raw/86742de1d23ae103e58713e1d4e0ca484f8d3459/godot2/patch_894_899.pck",
+     "https://gh-proxy.com/https://raw.githubusercontent.com/luiluu/zaishuayiba-updates/be4ecd4454ba11de9e23bdbacf1ea201a9ca9b8d/godot2/patch_894_899.pck",
+     "https://cdn.jsdelivr.net/gh/luiluu/zaishuayiba-updates@be4ecd4454ba11de9e23bdbacf1ea201a9ca9b8d/godot2/patch_894_899.pck",
+     "https://gcore.jsdelivr.net/gh/luiluu/zaishuayiba-updates@be4ecd4454ba11de9e23bdbacf1ea201a9ca9b8d/godot2/patch_894_899.pck",
+     "https://fastly.jsdelivr.net/gh/luiluu/zaishuayiba-updates@be4ecd4454ba11de9e23bdbacf1ea201a9ca9b8d/godot2/patch_894_899.pck",
+     "https://testingcf.jsdelivr.net/gh/luiluu/zaishuayiba-updates@be4ecd4454ba11de9e23bdbacf1ea201a9ca9b8d/godot2/patch_894_899.pck",
+     "https://raw.githubusercontent.com/luiluu/zaishuayiba-updates/be4ecd4454ba11de9e23bdbacf1ea201a9ca9b8d/godot2/patch_894_899.pck"
     ]
    }
   }
