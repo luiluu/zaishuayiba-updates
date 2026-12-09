@@ -1,31 +1,46 @@
 {
  "schema": 1,
  "latest": {
-  "version": "0.04.10",
-  "code": 899,
-  "date": "2026-11-28",
+  "version": "0.05.01",
+  "code": 900,
+  "date": "2026-12-09",
   "notes": [
-   "深渊商人出现后不再强制打开商店，走过去和他对话就能交易；修正了几张深渊图里商人站在墙里、对不上话的问题；几张原本不出商人的深渊路线图现在也会出现深渊商人。",
-   "装备检索的下拉菜单不再显示不全，可以拖动和滚动。",
-   "推动摇杆时会取消点地移动的目的地，不再被拉回原来点的位置。",
-   "元素之王的赐福掉落范围扩大，并加入保底；头顶也加入了保底。",
-   "五河琴里调整：火力值改为每场战斗重新积累，技能和专属武器的数值相应调整。"
+   "【新增】",
+   "时空漩涡四阶段开放：看过三阶段过场后，再次进入方桌大厅即可触发四阶段漫画与大厅异变（可跳过）。方桌大厅及相连七处场所换上新风貌，大厅新增新曲和调查内容。四阶段已到。下一次，灾厄降临。",
+   "漩涡之力波及战斗：部分强敌会以「化形」形态出现，生命更高、手段更凶。",
+   "伙伴「利姆露」重做：技能全部重做，围绕「捕食」层数运转。看完四阶段过场后，可在兑换大厅号角商店购买「伙伴号角：利姆露」招募。",
+   "老存档已有利姆露的，读档自动同步新技能。专武穿戴等级改为 75 级，未满 75 级的会自动卸回背包（不删件）。",
+   "法宝「永恒吞噬」改为入队自动穿戴，铁匠铺停售，已有的全部保留。",
+   "天海麒麟星补全专武进阶、战甲配方和领袖效果，旧存档自动补发遗漏的技能与装备。",
+   "【调整】",
+   "天海麒麟星「人剑」「地剑」「天剑」伤害调整。",
+   "护符「神秘的构史」不再出现负伤害或给目标回血。",
+   "奈叶多段大招在高魔力时不再卡顿。",
+   "【修复】",
+   "「头顶」跨存档、导入导出后层数异常或不涨层。",
+   "开启掉落动画时，深渊结算显示的黑龙进阶石、萨姆残核没进背包。",
+   "装备「狂妄」「杰作无我」时「扬名」增益异常消失。",
+   "贝吉特极意功在场时，云霄「黄庭」技能丢失生门追加；反击后行动衔接异常。",
+   "护符「智识的演算」追加伤害后，暴击跳字和伤害统计异常。",
+   "部分伙伴自动战斗估伤偏低，天海麒麟星多项效果未生效。",
+   "「极光剑一【非天专用】」「光明独角兽」两本书用后找不到配方：现可在珠宝制作中打造，用过的老档读档即出现。另一本「极光剑一」改为纪念收藏品。",
+   "步步遇敌时可能连续进入多场战斗、无法退出。"
   ]
  },
  "bases": {
   "894": {
    "patch": {
-    "code": 899,
-    "size": 1180832,
-    "sha256": "1967a651f1a45810ae1e4abc689b237daf9dff38495790431844e4111ce0f018",
+    "code": 900,
+    "size": 9086160,
+    "sha256": "3c478fd61302eed4a735d5eab8f02dc9fadd931fd058998e8991771612a3671e",
     "urls": [
-     "https://gitee.com/kyoluu/play-again_-xiyou_-kyo/raw/86742de1d23ae103e58713e1d4e0ca484f8d3459/godot2/patch_894_899.pck",
-     "https://gh-proxy.com/https://raw.githubusercontent.com/luiluu/zaishuayiba-updates/be4ecd4454ba11de9e23bdbacf1ea201a9ca9b8d/godot2/patch_894_899.pck",
-     "https://cdn.jsdelivr.net/gh/luiluu/zaishuayiba-updates@be4ecd4454ba11de9e23bdbacf1ea201a9ca9b8d/godot2/patch_894_899.pck",
-     "https://gcore.jsdelivr.net/gh/luiluu/zaishuayiba-updates@be4ecd4454ba11de9e23bdbacf1ea201a9ca9b8d/godot2/patch_894_899.pck",
-     "https://fastly.jsdelivr.net/gh/luiluu/zaishuayiba-updates@be4ecd4454ba11de9e23bdbacf1ea201a9ca9b8d/godot2/patch_894_899.pck",
-     "https://testingcf.jsdelivr.net/gh/luiluu/zaishuayiba-updates@be4ecd4454ba11de9e23bdbacf1ea201a9ca9b8d/godot2/patch_894_899.pck",
-     "https://raw.githubusercontent.com/luiluu/zaishuayiba-updates/be4ecd4454ba11de9e23bdbacf1ea201a9ca9b8d/godot2/patch_894_899.pck"
+     "https://gitee.com/kyoluu/play-again_-xiyou_-kyo/raw/11f8e16ab1347f5cddf3ffc2f7c07f22d721be0a/godot2/patch_894_900.pck",
+     "https://gh-proxy.com/https://raw.githubusercontent.com/luiluu/zaishuayiba-updates/8640d14ca83d89f8272b6b149020a8894c9c74fb/godot2/patch_894_900.pck",
+     "https://cdn.jsdelivr.net/gh/luiluu/zaishuayiba-updates@8640d14ca83d89f8272b6b149020a8894c9c74fb/godot2/patch_894_900.pck",
+     "https://gcore.jsdelivr.net/gh/luiluu/zaishuayiba-updates@8640d14ca83d89f8272b6b149020a8894c9c74fb/godot2/patch_894_900.pck",
+     "https://fastly.jsdelivr.net/gh/luiluu/zaishuayiba-updates@8640d14ca83d89f8272b6b149020a8894c9c74fb/godot2/patch_894_900.pck",
+     "https://testingcf.jsdelivr.net/gh/luiluu/zaishuayiba-updates@8640d14ca83d89f8272b6b149020a8894c9c74fb/godot2/patch_894_900.pck",
+     "https://raw.githubusercontent.com/luiluu/zaishuayiba-updates/8640d14ca83d89f8272b6b149020a8894c9c74fb/godot2/patch_894_900.pck"
     ]
    }
   }
