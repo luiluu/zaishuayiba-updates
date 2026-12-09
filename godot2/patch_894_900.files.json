@@ -1,0 +1,1423 @@
+{
+ "schema": 1,
+ "kind": "xiyou-patch-files",
+ "version": "0.900",
+ "code": 900,
+ "base_code": 894,
+ "min_base": 894,
+ "date": "2026-12-09",
+ "files": [
+  {
+   "path": "content/build_info.json",
+   "change": "modified",
+   "size": 140,
+   "sha256": "e5c52eb1dd0d7f135a8b9a8c895cf89c54560145321a359a542d032cdeba142e"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map018_foreground.png",
+   "change": "added",
+   "size": 79026,
+   "sha256": "e10b5799614aaf6420dc63eeef895a7b7aaf0d642a5ebaad5c0fd0844508df6e"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map018_foreground.png.import",
+   "change": "added",
+   "size": 985,
+   "sha256": "1406ddfe57c1904213b6adaa22426f63780ce2f151c201401a684beda07882da"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map018_ground.png",
+   "change": "added",
+   "size": 407184,
+   "sha256": "40a046d9d3df6688f26543fa53e7331ff828eb51c967e9fc84065276e994778b"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map018_ground.png.import",
+   "change": "added",
+   "size": 973,
+   "sha256": "24bcb9791ffe567130e38310c90d1ced74dec80613193c23dfbe4223e37e63a0"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map018_roots.png",
+   "change": "added",
+   "size": 44049,
+   "sha256": "3623443a04cf193fbe8ae2712323f2e88e7e6c7960fcea34dc7d88dc3e04a7e4"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map018_roots.png.import",
+   "change": "added",
+   "size": 969,
+   "sha256": "4ec8430509e16c677b00423eb209aa6c0b7f1f19509bd4fb1719b1c8b298ec5f"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map040_foreground.png",
+   "change": "added",
+   "size": 3845,
+   "sha256": "4b8baad9fbbae41192ebc7e3cb62cb49251dfaf910d471346a29f2bd6fa3ea11"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map040_foreground.png.import",
+   "change": "added",
+   "size": 985,
+   "sha256": "fb03858d3f821fd21a0b3cf9960e4434f43ce594e256c353e3a6b3f047ddc8a5"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map040_ground.png",
+   "change": "added",
+   "size": 84377,
+   "sha256": "9bd9a7c13dc4b8b3926034019084517c1b5f44797e66829388d88cd3a24a5b56"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map040_ground.png.import",
+   "change": "added",
+   "size": 973,
+   "sha256": "c97386a6f51e8adeac37a69ffe63c3b13c83591f50c913765f6b6739b6e9fc10"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map040_roots.png",
+   "change": "added",
+   "size": 13169,
+   "sha256": "604210d4b7c447308f0fb4336e0d181c24495ffd946466c20dd7860559c6deb7"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map040_roots.png.import",
+   "change": "added",
+   "size": 969,
+   "sha256": "50bcb81abc8a16e9b88c6fd7701418562a8751845bf4d1f5d288ffb7eebbe924"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map132_foreground.png",
+   "change": "added",
+   "size": 9071,
+   "sha256": "c4b8c7c0b36ba59b89320c3c86034df7e35f53723e49804da054f5f7e1cd723f"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map132_foreground.png.import",
+   "change": "added",
+   "size": 985,
+   "sha256": "221367fec3b34a00ef7397afb7e169e3fcbc1bde1130248e58588d96a8f234d2"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map132_ground.png",
+   "change": "added",
+   "size": 143211,
+   "sha256": "9eb13061c10d96af410222a39dac6d6c5a86d49d493309d044678605908b6e8f"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map132_ground.png.import",
+   "change": "added",
+   "size": 972,
+   "sha256": "81c667340b82a81c43b51127008e7883ce591705784bd31cf1f7bf1e9a954136"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map132_roots.png",
+   "change": "added",
+   "size": 38232,
+   "sha256": "9a172f7e0a251f7ae551c1021536bbef4a283e1bd4bf6c787adcc16572641580"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map132_roots.png.import",
+   "change": "added",
+   "size": 969,
+   "sha256": "2cd8a959b8d9c9d6705e61a6b24b81b65a44a4771551a7fe09edbed6ec06353d"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map187_a1.png",
+   "change": "added",
+   "size": 341304,
+   "sha256": "e6f4b877ac2469ce7504053e41e7668e7bde13e60247b12b875eb7f0e92d1444"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map187_a1.png.import",
+   "change": "added",
+   "size": 961,
+   "sha256": "b2eecd344789b007034cf1be546dc996ae9ff84c369201de9f2666e54162a66c"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map187_ground.png",
+   "change": "added",
+   "size": 76509,
+   "sha256": "b0f6d2d6788935f5632a419970602f68145b87556b7ff0edeb8917a219744b76"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map187_ground.png.import",
+   "change": "added",
+   "size": 973,
+   "sha256": "bf67c54c915ab6109dc7021951ab86e6f5229422238e6cb885b3195431a55a36"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map187_roots.png",
+   "change": "added",
+   "size": 45845,
+   "sha256": "2465d0881b841be365a892d45b3264bec377c46b82b905a4e4f8ceed2cffa911"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map187_roots.png.import",
+   "change": "added",
+   "size": 969,
+   "sha256": "032f7c9231f6f2c7bf75f11ac68e93070f811320bb7a50fd4e176b744dd1cfc4"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map195_a1.png",
+   "change": "added",
+   "size": 380255,
+   "sha256": "e2abee56f9055e1455b8854959a15e30735f457ddc0f4aa62ae5956ec4de2fe5"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map195_a1.png.import",
+   "change": "added",
+   "size": 961,
+   "sha256": "377239ae2bd765d592be7c288d2fff11425e0ac8d013efea200c8c28277b7321"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map195_foreground.png",
+   "change": "added",
+   "size": 18094,
+   "sha256": "b0943295e5df2220aa9d0e4f502712f314494bf7100c974dd9cb18285dcede5d"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map195_foreground.png.import",
+   "change": "added",
+   "size": 983,
+   "sha256": "e40054359e6774737e53f14ffd8d5e8e27a3eac7bbabe75f950962cf6de6a429"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map195_ground.png",
+   "change": "added",
+   "size": 931553,
+   "sha256": "6361c09952d11f4b3422b342acff22cfff414e47fb68576983e32ac88b8819b7"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map195_ground.png.import",
+   "change": "added",
+   "size": 973,
+   "sha256": "2ea602c03d0c722c0804f588b05854e5d511a7f77926539c8753967266e175bf"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map195_roots.png",
+   "change": "added",
+   "size": 80553,
+   "sha256": "e4be8a5b5f3d259e5ed9b5d11590c7bf228b4b6b12059a70086c977e22e6ba85"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map195_roots.png.import",
+   "change": "added",
+   "size": 970,
+   "sha256": "ee4b820689a37526ebeaf67164426ce58241f4e7c99b308fbb55f1dc9f56fcbd"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map224_foreground.png",
+   "change": "added",
+   "size": 50879,
+   "sha256": "faf18a9c43cde8543bc04067ae9cd361dab823a70bb38ac9929e5a5e90f3a500"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map224_foreground.png.import",
+   "change": "added",
+   "size": 985,
+   "sha256": "4e6e00dc1f0af6ed0c7a11d1e356cedb02cfab0d21dbf47851167811ae9d8494"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map224_ground.png",
+   "change": "added",
+   "size": 197333,
+   "sha256": "7fca8bcce72f50dbe7f637bd0209715f48e41996142dbcc167be294c28efe802"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map224_ground.png.import",
+   "change": "added",
+   "size": 972,
+   "sha256": "611ed9f4989f379da460bee0d010bb9b5f1ab6fbe7ef526128716f8e93606c84"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map224_roots.png",
+   "change": "added",
+   "size": 22478,
+   "sha256": "26323cbca0650ecce420dd1f3cee479ea182de05527bbb8e217cceb85367b109"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map224_roots.png.import",
+   "change": "added",
+   "size": 970,
+   "sha256": "bfaf9cef3a5c8018dee0c5ed581d19e9a6115d9a83c456bfc610f0b25222716e"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map225_a1.png",
+   "change": "added",
+   "size": 316045,
+   "sha256": "8b89de6f3cb96620b632b752b8d7ea6318122120c6c8e491ca8e5810f7935d8e"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map225_a1.png.import",
+   "change": "added",
+   "size": 960,
+   "sha256": "0ae90b1685c661b0d191b7ba02a94acc70b24ceaa2c2c34df4bcc625e7db8fb3"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map225_ground.png",
+   "change": "added",
+   "size": 1192055,
+   "sha256": "d82b9ab3efd7051a11aa2e6ef4b4a7dc97492682f7c7a1b847dc8bdad4432080"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map225_ground.png.import",
+   "change": "added",
+   "size": 973,
+   "sha256": "c1498d858f57feb7d5cd198ca98bacd301db484639e73311c204dd0dd6ee0843"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map225_roots.png",
+   "change": "added",
+   "size": 58058,
+   "sha256": "c76d14ed47b2299cee5dd6c093c4cca54dcd8f004bfa086ce78375cdc79778f5"
+  },
+  {
+   "path": "content/lobby/adjacent_stage4/Map225_roots.png.import",
+   "change": "added",
+   "size": 969,
+   "sha256": "1ae22d05f764cc76a095a8bd1a845eb45f19f03ae7e32c71b53c5dc78b9bcec5"
+  },
+  {
+   "path": "content/lobby/hall_stage4_backdrop.png",
+   "change": "added",
+   "size": 550610,
+   "sha256": "05e79a3d78874425bd7bac239867d5ebee4848aad861aa5b8bc886c1c87305e5"
+  },
+  {
+   "path": "content/lobby/hall_stage4_backdrop.png.import",
+   "change": "added",
+   "size": 978,
+   "sha256": "123add1dbd61c103ad98bd04a02fdbf1da39da1e83b7545cfc2cde42cdb41644"
+  },
+  {
+   "path": "content/lobby/hall_stage4_foreground.png",
+   "change": "added",
+   "size": 14634,
+   "sha256": "428f44522baca6a97638d8bd5dfdcd6428f20e4b986761bd0edb9bfe0b525c13"
+  },
+  {
+   "path": "content/lobby/hall_stage4_foreground.png.import",
+   "change": "added",
+   "size": 984,
+   "sha256": "20ed7661dc4f21ffbb5b8f72a142b6d88d6666e0d18d6a93c255707bda8a08ac"
+  },
+  {
+   "path": "content/lobby/hall_stage4_roots.png",
+   "change": "added",
+   "size": 68617,
+   "sha256": "4978d67a17a890cba7d83c7464cacddb0af5e856d03f167a3e5a7cef4c2fa336"
+  },
+  {
+   "path": "content/lobby/hall_stage4_roots.png.import",
+   "change": "added",
+   "size": 969,
+   "sha256": "4d2a794b8fcdea24f2d74e6ffc2b210b4315c90d9e6bad5e44fed58f87c245cb"
+  },
+  {
+   "path": "content/lobby/hall_stage4_roots_growth.png",
+   "change": "added",
+   "size": 37903,
+   "sha256": "543ee9725dd7b0197ec285d1daddbb62cf93a3f51fb959c34dbfac03ae993b2f"
+  },
+  {
+   "path": "content/lobby/hall_stage4_roots_growth.png.import",
+   "change": "added",
+   "size": 989,
+   "sha256": "f496b420e154818ad1aa70d3f050fd50d854c506a2c43261af8a155c29ffdfd1"
+  },
+  {
+   "path": "content/lobby/hall_stage4_runoff.png",
+   "change": "added",
+   "size": 36903,
+   "sha256": "5c3bbf71011964484193c260ebcb8766d2f2f93894ee02dc112d8cfff181dbe1"
+  },
+  {
+   "path": "content/lobby/hall_stage4_runoff.png.import",
+   "change": "added",
+   "size": 972,
+   "sha256": "745ff7d1f98c255c210cd585072ce5b7887f029c062c3b993648630dc2ace6f3"
+  },
+  {
+   "path": "content/lobby/hall_stage4_void_bg.png",
+   "change": "added",
+   "size": 169137,
+   "sha256": "670633d1ff1f2f280ac83ede3e758d78fcc476d1222e7550fe06cf68b121d0c1"
+  },
+  {
+   "path": "content/lobby/hall_stage4_void_bg.png.import",
+   "change": "added",
+   "size": 974,
+   "sha256": "a081de7e00066afacb9952e1e2656bc5c33fa5c49ec940af1a82f3a54e86a6e2"
+  },
+  {
+   "path": "content/lobby/hall_stage4_vortex_abyss.png",
+   "change": "added",
+   "size": 1688123,
+   "sha256": "7817b33eb1a45d93b1174ca387aa72caded1951910d8f89e02d281690b351f8f"
+  },
+  {
+   "path": "content/lobby/hall_stage4_vortex_abyss.png.import",
+   "change": "added",
+   "size": 990,
+   "sha256": "f39c81ade3ecf26e6756c338faba06c4aa2021513144bb0894f002d272d6122a"
+  },
+  {
+   "path": "content/lobby/hall_stage4_vortex_core.png",
+   "change": "added",
+   "size": 163705,
+   "sha256": "aff69ee60c7b5a7b28160dd332a00148871a02ffb9a0a10b26a305aad4adb215"
+  },
+  {
+   "path": "content/lobby/hall_stage4_vortex_core.png.import",
+   "change": "added",
+   "size": 987,
+   "sha256": "6513760b1545adb66a83248d09318c45a73414f522edd0b21bc0a5779f2de253"
+  },
+  {
+   "path": "content/monsters/rift/README.md",
+   "change": "added",
+   "size": 2272,
+   "sha256": "c79416b78889dec6c222833ab951af638c78746e55eca5d9443794ad6d43e63f"
+  },
+  {
+   "path": "content/monsters/rift/anchors.json",
+   "change": "added",
+   "size": 8367,
+   "sha256": "6af1986f236cc70c78f298eb76d57d02f5d832c310e69ae2a960cecdc440b4de"
+  },
+  {
+   "path": "content/monsters/rift/finbone/huaxing/limb_back.png",
+   "change": "added",
+   "size": 2827,
+   "sha256": "1afa09012a6ef50f7c038b1698641f4a4dcd6490dc7ab21bce7de8438e664c31"
+  },
+  {
+   "path": "content/monsters/rift/finbone/huaxing/limb_back.png.import",
+   "change": "added",
+   "size": 968,
+   "sha256": "0f7fa4309534e33f1ea13810ec7c6c0220eb1a3f3c59be85935e4df464d349cf"
+  },
+  {
+   "path": "content/monsters/rift/finbone/huaxing/root_front.png",
+   "change": "added",
+   "size": 1522,
+   "sha256": "9976395a8f9c96361f00f3690297770c7396e830424d82c20e34aa50bb6579c3"
+  },
+  {
+   "path": "content/monsters/rift/finbone/huaxing/root_front.png.import",
+   "change": "added",
+   "size": 972,
+   "sha256": "1b5aa20fd0d1a0a6e945b27c3aaef83d369c03fe38bf641492419b7d47d786a3"
+  },
+  {
+   "path": "content/monsters/rift/finbone/qinran/stain.png",
+   "change": "added",
+   "size": 13500,
+   "sha256": "40a0bd6be70b07da402de3a9a544b77ab40c4b3b7080d536aa0bff04b74876d4"
+  },
+  {
+   "path": "content/monsters/rift/finbone/qinran/stain.png.import",
+   "change": "added",
+   "size": 956,
+   "sha256": "da0b7b6cf0dc2e0d9d4673b5eb712a2b20af901201d470c7d68e3af1f79bedd4"
+  },
+  {
+   "path": "content/monsters/rift/finbone/shigu/bone_back.png",
+   "change": "added",
+   "size": 867,
+   "sha256": "f23cdda1644e3bc47478e70c4cd941ff2cf0b0b7899226edae8f47dc8005444d"
+  },
+  {
+   "path": "content/monsters/rift/finbone/shigu/bone_back.png.import",
+   "change": "added",
+   "size": 967,
+   "sha256": "b9c4382b9c99f8bf70015f75e21b9928d0009927381a1d54c1341f088960cd02"
+  },
+  {
+   "path": "content/monsters/rift/finbone/shigu/tear_front.png",
+   "change": "added",
+   "size": 1329,
+   "sha256": "9d128cf84378cb9dcea985f19df8c9910736e59e9f1cf4ea3776dd3b8cb51a93"
+  },
+  {
+   "path": "content/monsters/rift/finbone/shigu/tear_front.png.import",
+   "change": "added",
+   "size": 969,
+   "sha256": "41d25e0a711ffe49a958ad74bc921d81462383c856663327706c569cec49b5d0"
+  },
+  {
+   "path": "content/monsters/rift/humanoid/huaxing/limb_back.png",
+   "change": "added",
+   "size": 2088,
+   "sha256": "297fc5ead11c735b4413b8b0a9fc9be608efb1ef866442563f690f4306505614"
+  },
+  {
+   "path": "content/monsters/rift/humanoid/huaxing/limb_back.png.import",
+   "change": "added",
+   "size": 970,
+   "sha256": "e0828e9422639ab79db355fc699bd53e305ed9529fb25618bdd96db624e4f104"
+  },
+  {
+   "path": "content/monsters/rift/humanoid/huaxing/root_front.png",
+   "change": "added",
+   "size": 1123,
+   "sha256": "f852a6b37554fa4660a8f7e143aeda8c538fd03cc57369d1a154e8870b0d1ea4"
+  },
+  {
+   "path": "content/monsters/rift/humanoid/huaxing/root_front.png.import",
+   "change": "added",
+   "size": 973,
+   "sha256": "b2ce544059ab4155b7e63a72485765ebac88b36b00e2995492dd1a46a40422b5"
+  },
+  {
+   "path": "content/monsters/rift/humanoid/qinran/stain.png",
+   "change": "added",
+   "size": 4807,
+   "sha256": "3bc7cff4ca287ae2148c454c03e864a3f7ad625037c4714bc82e0337636cbf9d"
+  },
+  {
+   "path": "content/monsters/rift/humanoid/qinran/stain.png.import",
+   "change": "added",
+   "size": 956,
+   "sha256": "3668c46ae764995061c00abe29914aada682fa174ea5d55f46c3ed2bd9ece42d"
+  },
+  {
+   "path": "content/monsters/rift/humanoid/shigu/bone_back.png",
+   "change": "added",
+   "size": 258,
+   "sha256": "dd4122106f25e208a3fb796e204061fa174ae1ee7931462ad0cb99ba1c717183"
+  },
+  {
+   "path": "content/monsters/rift/humanoid/shigu/bone_back.png.import",
+   "change": "added",
+   "size": 968,
+   "sha256": "b30ac800989eb55bef4916cb374e5fd248f39bae2f4cfd0b53acaacf6e1a6948"
+  },
+  {
+   "path": "content/monsters/rift/humanoid/shigu/tear_front.png",
+   "change": "added",
+   "size": 996,
+   "sha256": "576bf154c8ba4f4ddc66fcf2106c94d2dd39a5a202142a6a99c7016f64964897"
+  },
+  {
+   "path": "content/monsters/rift/humanoid/shigu/tear_front.png.import",
+   "change": "added",
+   "size": 971,
+   "sha256": "c9dfb71cdf92763e0c52fa0ff7be595c645cd706dc2a50eff17705921ecfae61"
+  },
+  {
+   "path": "content/monsters/rift/overrides.json",
+   "change": "added",
+   "size": 18161,
+   "sha256": "0a1ba89f84587b0e5fee924a0b2c5fc7185ef1a3064db177bcf7953edad551b2"
+  },
+  {
+   "path": "content/monsters/rift/profiles.json",
+   "change": "added",
+   "size": 38769,
+   "sha256": "9516a5fe1225843ca759562acde5574cf4dd8a527052413599b5b37b3f1b40ef"
+  },
+  {
+   "path": "content/monsters/rift/rockshell/huaxing/limb_back.png",
+   "change": "added",
+   "size": 6810,
+   "sha256": "906952031e839790c31517fde7034b955d4693a50cfc695649498f87795747ec"
+  },
+  {
+   "path": "content/monsters/rift/rockshell/huaxing/limb_back.png.import",
+   "change": "added",
+   "size": 970,
+   "sha256": "fdc070a0155a737f5351b10be3ad5acab159dcfc809cea5b2ae227d4dcb5dc9a"
+  },
+  {
+   "path": "content/monsters/rift/rockshell/huaxing/root_front.png",
+   "change": "added",
+   "size": 5261,
+   "sha256": "ee2fb6f0e0016137471db645285d5f2ac77b4cd8dd741878cae84c2e4a3c9c38"
+  },
+  {
+   "path": "content/monsters/rift/rockshell/huaxing/root_front.png.import",
+   "change": "added",
+   "size": 973,
+   "sha256": "552011e9ada4f821307a7a33b838ecea8714981d68962722b1e873c7040a5b73"
+  },
+  {
+   "path": "content/monsters/rift/rockshell/qinran/stain.png",
+   "change": "added",
+   "size": 106015,
+   "sha256": "b4f35574cce1a37b27fc22cf16b355845feb87f9f5b0190cced064528319f6cd"
+  },
+  {
+   "path": "content/monsters/rift/rockshell/qinran/stain.png.import",
+   "change": "added",
+   "size": 957,
+   "sha256": "bc1bff0c3b58e37401290d83e6a726b0172ac6c145986a764b1eecfe2046e90f"
+  },
+  {
+   "path": "content/monsters/rift/rockshell/shigu/bone_back.png",
+   "change": "added",
+   "size": 858,
+   "sha256": "ba357ee52d215c3e4c5298ff8a69eb0c1af2b2e28ab93d19fd37a0351b7e646c"
+  },
+  {
+   "path": "content/monsters/rift/rockshell/shigu/bone_back.png.import",
+   "change": "added",
+   "size": 969,
+   "sha256": "28e4fc12c129b24c78a86e119c3434ca6ca0adc294ca352b134e105bd7cecaa3"
+  },
+  {
+   "path": "content/monsters/rift/rockshell/shigu/tear_front.png",
+   "change": "added",
+   "size": 7710,
+   "sha256": "96a1e2e0775e5a27f04b7525619dca54a88c42aaeab933075096da0ded9a706b"
+  },
+  {
+   "path": "content/monsters/rift/rockshell/shigu/tear_front.png.import",
+   "change": "added",
+   "size": 972,
+   "sha256": "13029c7c2fe987832be459b3fec0963d67e6ff40bd4b8a72a798b76593f72032"
+  },
+  {
+   "path": "content/monsters/rift/西游战斗怪模板清单.md",
+   "change": "added",
+   "size": 132035,
+   "sha256": "017fa181e3fcfa85008e4658f08bcef530e4e542602ed0304ca0c15cf2b0f225"
+  },
+  {
+   "path": "content/rift4/README.md",
+   "change": "added",
+   "size": 5222,
+   "sha256": "95f754fc25827a374c3c8fd5dd772bb2c73b9b1eb6b6e4717eb97ca9fde262aa"
+  },
+  {
+   "path": "content/rift4/rift4_comic_sfx.ogg",
+   "change": "added",
+   "size": 272156,
+   "sha256": "656990c170e0f0ed66bf725310054927f43bad94629b2b1dade4a89a8640b85a"
+  },
+  {
+   "path": "content/rift4/rift4_comic_sfx.ogg.import",
+   "change": "added",
+   "size": 415,
+   "sha256": "a00abb43467721504cf2d8c1dc198a49cfee76e3f9ea4f1b70a3f2941563d1a4"
+  },
+  {
+   "path": "content/rift4/rift4_mid_end.webp",
+   "change": "added",
+   "size": 131034,
+   "sha256": "283340f74e1e7dbb28bfefb84fc559de2ae2ed30037d564b4fe9bce4d1716d7f"
+  },
+  {
+   "path": "content/rift4/rift4_mid_end.webp.import",
+   "change": "added",
+   "size": 961,
+   "sha256": "fd4aad254aea05b137efb23727e08e343c747b7cdfa4c14598d925e87ec59508"
+  },
+  {
+   "path": "content/rift4/rift4_r10_p9b.webp",
+   "change": "added",
+   "size": 103962,
+   "sha256": "66fd2c111add6bad75a4372f3a4973fb429b312315609037d635b7520e449f9d"
+  },
+  {
+   "path": "content/rift4/rift4_r10_p9b.webp.import",
+   "change": "added",
+   "size": 960,
+   "sha256": "1e335d478fc7289e90c4bcc54eeab1197106da1de61678393a287b783f8a466e"
+  },
+  {
+   "path": "content/rift4/rift4_r1_1.webp",
+   "change": "added",
+   "size": 164936,
+   "sha256": "b6e72f14c45603be5b9c73abd7c52f3bfd021887cd07bcd70dd7ed32d5e87a8f"
+  },
+  {
+   "path": "content/rift4/rift4_r1_1.webp.import",
+   "change": "added",
+   "size": 952,
+   "sha256": "6afebfc57bcffe4bf9f7cb78b79afb94e38a0301c51586ad66d1bf33755c3508"
+  },
+  {
+   "path": "content/rift4/rift4_r1_2.webp",
+   "change": "added",
+   "size": 153714,
+   "sha256": "62dadfaf7a926d4c8ba1dd73d49730c1b455b022f45f635189e8086ae02202c9"
+  },
+  {
+   "path": "content/rift4/rift4_r1_2.webp.import",
+   "change": "added",
+   "size": 952,
+   "sha256": "d042ca97046915f7f4207f8848d3f0e6292a1336f2855e844c94364ad557881d"
+  },
+  {
+   "path": "content/rift4/rift4_r1_3.webp",
+   "change": "added",
+   "size": 85458,
+   "sha256": "85a2b4cf9a3977c60b350f481fd7981ba9bdaccb02775f6541b63c2cad9ebf53"
+  },
+  {
+   "path": "content/rift4/rift4_r1_3.webp.import",
+   "change": "added",
+   "size": 952,
+   "sha256": "01b3f41953144231bbe7fddae70fa4799a68ebd456c1f6fbabd36fcbde393d42"
+  },
+  {
+   "path": "content/rift4/rift4_r1_4.webp",
+   "change": "added",
+   "size": 78992,
+   "sha256": "0d798dd0d46ca040e68a3ffd8eaf9adec8e139cc1b9b9580960bc6a5a802ca8c"
+  },
+  {
+   "path": "content/rift4/rift4_r1_4.webp.import",
+   "change": "added",
+   "size": 952,
+   "sha256": "c93508e2fc9efd259d7d6dcb6338c9e21afe7603eb70743d8dd06b05cccfaff4"
+  },
+  {
+   "path": "content/rift4/rift4_r2_mob.webp",
+   "change": "added",
+   "size": 168364,
+   "sha256": "d212d460c5dbb4155c7697de4f545148028824d7dc98354114542e16fbe65b53"
+  },
+  {
+   "path": "content/rift4/rift4_r2_mob.webp.import",
+   "change": "added",
+   "size": 958,
+   "sha256": "0b100f43f8bd79d6e2f595f0aee1d268390058ae49ad4aed338111aaef428252"
+  },
+  {
+   "path": "content/rift4/rift4_r2b_lurk.webp",
+   "change": "added",
+   "size": 85412,
+   "sha256": "75823c7c989b19750e83ed22d15045d747b84e238c24b657f7d28798123a50d3"
+  },
+  {
+   "path": "content/rift4/rift4_r2b_lurk.webp.import",
+   "change": "added",
+   "size": 964,
+   "sha256": "ef8c36930d2a8b1cb589c366f5453e666ce3c94fe0f4b0b28d57ba4de22c1f1b"
+  },
+  {
+   "path": "content/rift4/rift4_r3_flame.webp",
+   "change": "added",
+   "size": 78794,
+   "sha256": "def9989e86b8b4a572cf5b353124e482031f8d58abc8c42164deffaafd644e99"
+  },
+  {
+   "path": "content/rift4/rift4_r3_flame.webp.import",
+   "change": "added",
+   "size": 964,
+   "sha256": "52a6cb0e4292ecc27ad448a95a01acfe3dee8499cc9b11763b2c08747e736553"
+  },
+  {
+   "path": "content/rift4/rift4_r4_cage.webp",
+   "change": "added",
+   "size": 79790,
+   "sha256": "5ec01e525656b058cd830024c94277ebb4a1e7bd7ee1bbdbef71609cea2f0aa8"
+  },
+  {
+   "path": "content/rift4/rift4_r4_cage.webp.import",
+   "change": "added",
+   "size": 961,
+   "sha256": "e3fc22ec376aef28cd8a9e537e465ea60756208d7852fa95564e5ecb88b79f27"
+  },
+  {
+   "path": "content/rift4/rift4_r5a_p9.webp",
+   "change": "added",
+   "size": 160950,
+   "sha256": "14dabc59a87c212669ea35c5daf07dd8baa3b125f38598a30d83f73e7ebeef32"
+  },
+  {
+   "path": "content/rift4/rift4_r5a_p9.webp.import",
+   "change": "added",
+   "size": 958,
+   "sha256": "92798af8f1197ec5162e2c387c01a4a3b6adee30d12496b237ffd8dbdb5de0a8"
+  },
+  {
+   "path": "content/rift4/rift4_r5b_1.webp",
+   "change": "added",
+   "size": 144982,
+   "sha256": "0a7c53f0dbfb6a0f0d1013e768efa7b19c8ff25a04c1419154873b1157ef418b"
+  },
+  {
+   "path": "content/rift4/rift4_r5b_1.webp.import",
+   "change": "added",
+   "size": 955,
+   "sha256": "e5d35e84e28db25f2587b200b323a96555f925a1e64b6cf07bdd7e294dda2907"
+  },
+  {
+   "path": "content/rift4/rift4_r5b_2.webp",
+   "change": "added",
+   "size": 156336,
+   "sha256": "2c816cbe590519300a1d953c60b44836548da4d66d30a4a2df364afc82a32ada"
+  },
+  {
+   "path": "content/rift4/rift4_r5b_2.webp.import",
+   "change": "added",
+   "size": 955,
+   "sha256": "7a4d95afb8115048f3ad816d82a57ff4bec0251a7bd293684d7b5437eee2584d"
+  },
+  {
+   "path": "content/rift4/rift4_r5b_3.webp",
+   "change": "added",
+   "size": 138104,
+   "sha256": "f56fafb4d93d01747e62f5fdd9c26dc8b69c6ca70e385d4e1fc8fc2ce3c7dbc7"
+  },
+  {
+   "path": "content/rift4/rift4_r5b_3.webp.import",
+   "change": "added",
+   "size": 955,
+   "sha256": "35e9fba0fdb4385e6c2a08676179e92821c406e5baa92b45a819c438805f4a9a"
+  },
+  {
+   "path": "content/rift4/rift4_r5c_portrait.webp",
+   "change": "added",
+   "size": 54206,
+   "sha256": "fc0e749ffe31108dbcf772950115c98b97d1849fe6d36cbc7b39ce88a4d2e29f"
+  },
+  {
+   "path": "content/rift4/rift4_r5c_portrait.webp.import",
+   "change": "added",
+   "size": 976,
+   "sha256": "c39f062c75a329eb9d9b36eb766f7f43d259d5d1b64dbf2bcde2026192b0b9d9"
+  },
+  {
+   "path": "content/rift4/rift4_r6_settle.webp",
+   "change": "added",
+   "size": 53566,
+   "sha256": "da2a283f4f0fa0c03ec8a6a80a3bacac64b0ba412369d3a78f28dd1f5f54362d"
+  },
+  {
+   "path": "content/rift4/rift4_r6_settle.webp.import",
+   "change": "added",
+   "size": 967,
+   "sha256": "7b909016391c9ab14e69a88d5ff0bc000c568a26144eb4f36a7a3249d24dbf41"
+  },
+  {
+   "path": "content/rift4/rift4_r7_p8a.webp",
+   "change": "added",
+   "size": 87154,
+   "sha256": "8a1f3cbd2887d579390d441626f25e8cfe050709ff4dcc8c095bf7e2c88e9b28"
+  },
+  {
+   "path": "content/rift4/rift4_r7_p8a.webp.import",
+   "change": "added",
+   "size": 958,
+   "sha256": "4cd1f99fa3c139bdca252605fe78f9e7921cadf899a9539d432da06589e9c003"
+  },
+  {
+   "path": "content/rift4/rift4_r8_p8b.webp",
+   "change": "added",
+   "size": 110362,
+   "sha256": "9189ec3a33eb12c6eb217b16c93d652ea12b9baf6a08c4357dd5ee9d87c84ecf"
+  },
+  {
+   "path": "content/rift4/rift4_r8_p8b.webp.import",
+   "change": "added",
+   "size": 958,
+   "sha256": "d8db48bcfc989a200f38876008d18000a0c58b6a00afb0ab7d5a706bbfbdfb1b"
+  },
+  {
+   "path": "content/rift4/rift4_r9_p9a.webp",
+   "change": "added",
+   "size": 127740,
+   "sha256": "a1bb602fe00fdc24a06c1c16494c6a3cec7ee32fed6399ecc8ee5c592234b24c"
+  },
+  {
+   "path": "content/rift4/rift4_r9_p9a.webp.import",
+   "change": "added",
+   "size": 957,
+   "sha256": "54c750925e2d024ed3549132f672f1cc7c5b5b056e2694ff25c3cc7111429b1e"
+  },
+  {
+   "path": "core/touch_controls.gd",
+   "change": "modified",
+   "size": 49948,
+   "sha256": "d5497634ecc0448812bdb84d3314092697079d254a4c0235d908f52828b9d491"
+  },
+  {
+   "path": "core/update_check.gd",
+   "change": "modified",
+   "size": 11481,
+   "sha256": "a124f9afe0f62172c04f66614ada1c96e9d022076d7d6fc3d46e7eef7e5adc20"
+  },
+  {
+   "path": "core/update_client.gd",
+   "change": "modified",
+   "size": 9519,
+   "sha256": "1c578e126012c41c9d7127b0575cf6a8d637987196320c4483d3a22e14e5614e"
+  },
+  {
+   "path": "core/window_fit.gd",
+   "change": "modified",
+   "size": 2779,
+   "sha256": "c6fb113ae797f5f3b19282ec70502a782bf58f5580ef05ebfdf56e3f98df97f2"
+  },
+  {
+   "path": "modes/xiyou/battle/action_sequence.gd",
+   "change": "modified",
+   "size": 31421,
+   "sha256": "4ea50b16d34e311c2549162da259008db736b43e0fe2412d239de3ef2ea7b8f7"
+  },
+  {
+   "path": "modes/xiyou/battle/battle_eval.gd",
+   "change": "modified",
+   "size": 20052,
+   "sha256": "98393291aaed39d6d90a7c30f8a75bd74c6ffae0957691e9d4a496c2ee64b17b"
+  },
+  {
+   "path": "modes/xiyou/battle/battle_logic.gd",
+   "change": "modified",
+   "size": 252208,
+   "sha256": "967c76509850432472a11e5ec33b4f778c47090de81aa002fb6e4f02c5572c0f"
+  },
+  {
+   "path": "modes/xiyou/battle/battle_scene.gd",
+   "change": "modified",
+   "size": 160197,
+   "sha256": "7f19e8d52343d2bb66761d197175add7538cb63ea53211812b3284a71e8fb072"
+  },
+  {
+   "path": "modes/xiyou/battle/battler_sprite.gd",
+   "change": "modified",
+   "size": 46641,
+   "sha256": "a53a7515866b78ad8cf1cd82ece3cee61c0411421c323cb039c9ddad5019364a"
+  },
+  {
+   "path": "modes/xiyou/battle/combo_counter.gd",
+   "change": "modified",
+   "size": 5385,
+   "sha256": "f7c94f3643ddb2ae1d021284009283d9e880edb16224f47af13893b16186f5fe"
+  },
+  {
+   "path": "modes/xiyou/battle/rift_alien_parts.gd",
+   "change": "added",
+   "size": 12652,
+   "sha256": "8551c09148351e4bc0250db461d0e521ee0b0c104246f3bceef26951ff727695"
+  },
+  {
+   "path": "modes/xiyou/battle/rift_alien_parts.gd.uid",
+   "change": "added",
+   "size": 19,
+   "sha256": "692372d8472dfcacccd52376eb525589554f8a8a6001f07d6ce1253d4ccc2fb5"
+  },
+  {
+   "path": "modes/xiyou/battle/side_status.gd",
+   "change": "modified",
+   "size": 17625,
+   "sha256": "e0d61b5955706bdadfebc2902ef2c2abb5ed06e099f18c6b7dbe806df63bdb85"
+  },
+  {
+   "path": "modes/xiyou/battle/smart_ai.gd",
+   "change": "modified",
+   "size": 65843,
+   "sha256": "35e8d106fd168f3baeda192048913b8640fef185ee5b71354d8fd882eb275850"
+  },
+  {
+   "path": "modes/xiyou/core/abyss_merchant.gd",
+   "change": "modified",
+   "size": 22164,
+   "sha256": "8131f331b6e33841101c9dda0b2239b1a665b17199204153a9e9d336ca31b79a"
+  },
+  {
+   "path": "modes/xiyou/core/actor.gd",
+   "change": "modified",
+   "size": 96856,
+   "sha256": "b9020c453bb146085fc252dff2ff9155026fb487aff2a85965145c2b55547207"
+  },
+  {
+   "path": "modes/xiyou/core/actor_damage_hooks.gd",
+   "change": "modified",
+   "size": 6164,
+   "sha256": "a4040f0be3e0f6d8ba732975cf9a59ab69e701936885464f5714e7d0ccf5d299"
+  },
+  {
+   "path": "modes/xiyou/core/actor_modules.gd",
+   "change": "modified",
+   "size": 10373,
+   "sha256": "87b7d73806840f8734f6208f0ad84368e9523acc9ca9e3b9796192fb807ecea0"
+  },
+  {
+   "path": "modes/xiyou/core/alienation.gd",
+   "change": "modified",
+   "size": 23541,
+   "sha256": "85ab7f854415eb305c37a729bf17dbf26590bba5c9c0389b4adc4ed968a50859"
+  },
+  {
+   "path": "modes/xiyou/core/audio.gd",
+   "change": "modified",
+   "size": 3153,
+   "sha256": "2427f213474bacc9bcacefa07f6341b04bcac8f33fc9bb4893729ad09b24b80d"
+  },
+  {
+   "path": "modes/xiyou/core/baby_all_actors.gd",
+   "change": "modified",
+   "size": 5218,
+   "sha256": "22cb81bdca24dab73297155308a8140997cab4f526f504ac363eecc21336f03e"
+  },
+  {
+   "path": "modes/xiyou/core/battle_common_event.gd",
+   "change": "modified",
+   "size": 6595,
+   "sha256": "64eaa0d2746b4b5d399095d3aaee6daf0ed1e1516ad16f9456a6bb25b07773ac"
+  },
+  {
+   "path": "modes/xiyou/core/battler.gd",
+   "change": "modified",
+   "size": 55096,
+   "sha256": "034c33ea8542442432fc8b78b0022c8f7d997fd1de7d5afe5f116f9380757908"
+  },
+  {
+   "path": "modes/xiyou/core/canglong.gd",
+   "change": "modified",
+   "size": 8456,
+   "sha256": "d18b88d1fa1859a2d4c88e96761105eeff2af2caa93bbd7febcea941eee7bd26"
+  },
+  {
+   "path": "modes/xiyou/core/crafting.gd",
+   "change": "modified",
+   "size": 9074,
+   "sha256": "592a3b9b140067242595b4a42732687d5826bf566a1bd6cab16e11b9ee5c8cfe"
+  },
+  {
+   "path": "modes/xiyou/core/damage.gd",
+   "change": "modified",
+   "size": 40502,
+   "sha256": "1d42d2b9d849cd09707b6a5fc29604e8688615dcee88b8d9a965125fa020f40c"
+  },
+  {
+   "path": "modes/xiyou/core/demon_crown.gd",
+   "change": "modified",
+   "size": 51760,
+   "sha256": "997a265d8d2456ce44ced50980498a7f38afe893c4f5fe26291ce8fc29fe13cf"
+  },
+  {
+   "path": "modes/xiyou/core/designation.gd",
+   "change": "modified",
+   "size": 4953,
+   "sha256": "f5815395d9bc0eee2b34f44173299d47c48a18b8ef16f5446f1daa4537505492"
+  },
+  {
+   "path": "modes/xiyou/core/elemental_king.gd",
+   "change": "modified",
+   "size": 14177,
+   "sha256": "8f39898b293a8191e87434d7e727ab3ca24c545948aab628da6ca933d13f6563"
+  },
+  {
+   "path": "modes/xiyou/core/formula_execution.gd",
+   "change": "modified",
+   "size": 11941,
+   "sha256": "8283026ccea3661679bcd885671b03b0f165e4c0ea1e75aad1663eb73a5df2c8"
+  },
+  {
+   "path": "modes/xiyou/core/gear.gd",
+   "change": "modified",
+   "size": 23775,
+   "sha256": "e6256cd9ad6cd75cb77a65a0bc9f4401bb054561053fe14ad7844abb5845878e"
+  },
+  {
+   "path": "modes/xiyou/core/gear_query.gd",
+   "change": "modified",
+   "size": 14064,
+   "sha256": "b30f9a385c2057c40c7d0dc36a64942c0701ba83eaf5dd028e58168bb0287698"
+  },
+  {
+   "path": "modes/xiyou/core/guyu.gd",
+   "change": "modified",
+   "size": 47816,
+   "sha256": "b786994b60f0501fb9c8b665111b0502c05f5084bc76b3700542bab2f0ed3918"
+  },
+  {
+   "path": "modes/xiyou/core/honghuang_titles.gd",
+   "change": "modified",
+   "size": 19711,
+   "sha256": "b542dde2a476518f56a6ccb4b15503f03bfc1402ae9479dbb339dca47cdbe594"
+  },
+  {
+   "path": "modes/xiyou/core/hubris.gd",
+   "change": "modified",
+   "size": 13562,
+   "sha256": "d153fe3d18a85b892a27157d032a85a399123ce12a420f896ec62fc802df303a"
+  },
+  {
+   "path": "modes/xiyou/core/imported_balance.gd",
+   "change": "modified",
+   "size": 13369,
+   "sha256": "105ee110f006fe407ccce3b94b4c83515eafa8e6b73b3cf6b49044f292603ea8"
+  },
+  {
+   "path": "modes/xiyou/core/item_marks.gd",
+   "change": "modified",
+   "size": 41872,
+   "sha256": "cc3c490b68094375b969d5ca16660f467d9c18f110811ee441925a21c719fa60"
+  },
+  {
+   "path": "modes/xiyou/core/lead_actor.gd",
+   "change": "modified",
+   "size": 2842,
+   "sha256": "e5c22de38f5ac9adca72336477f7aed5d73f6ccb334fe7bfd78a4482f8d00812"
+  },
+  {
+   "path": "modes/xiyou/core/liuying.gd",
+   "change": "modified",
+   "size": 37443,
+   "sha256": "0284c7c28ac009150c4ad1fac4417886c3886cdce0eb81753a6e1e02271ac474"
+  },
+  {
+   "path": "modes/xiyou/core/magic_weapon.gd",
+   "change": "modified",
+   "size": 18676,
+   "sha256": "3251f17f0e400edf59ba1971e11d2d5793ff5c0123b84e482fc28c0d14b7e812"
+  },
+  {
+   "path": "modes/xiyou/core/mira.gd",
+   "change": "modified",
+   "size": 18709,
+   "sha256": "d1d601cf6338c99e70cf4bbef805f5718bd85e2501bf5de3927419acc9b0b302"
+  },
+  {
+   "path": "modes/xiyou/core/nanoha.gd",
+   "change": "modified",
+   "size": 18122,
+   "sha256": "d1f5e3f56ea38ba655baf350d5fbc69d61a547f729fd8acf7c69202b06fccd0f"
+  },
+  {
+   "path": "modes/xiyou/core/qilinxing.gd",
+   "change": "added",
+   "size": 41727,
+   "sha256": "27428ad54fc2551cf929ef346185b2a88ed8f1f699ff044ac89ab48379209425"
+  },
+  {
+   "path": "modes/xiyou/core/qilinxing.gd.uid",
+   "change": "added",
+   "size": 20,
+   "sha256": "7b8e3ee745e49a0c72f3d79e0f22cf445cd47d441e3f9d5c3d4d4bb78b7f4fbd"
+  },
+  {
+   "path": "modes/xiyou/core/resource_context.gd",
+   "change": "modified",
+   "size": 19724,
+   "sha256": "c0954cdf1386161701682eb3adf10659a08551655bc8c3c50ddba71c70a93d3b"
+  },
+  {
+   "path": "modes/xiyou/core/rift.gd",
+   "change": "modified",
+   "size": 29290,
+   "sha256": "8b949eb343aaa59841fec538a32adb89c59d5e7431f6bdcf5ba7e2b5cddac4be"
+  },
+  {
+   "path": "modes/xiyou/core/rift_alien.gd",
+   "change": "modified",
+   "size": 26054,
+   "sha256": "1ec3abd7dc529265fb7840e6572d44f19f923620277c7ef37d8220b618c467fc"
+  },
+  {
+   "path": "modes/xiyou/core/rimuru.gd",
+   "change": "added",
+   "size": 68069,
+   "sha256": "6bdef3e3036b9b3b323a909772649ae60df80f5c7e0eca344aee5e907ae9dfcd"
+  },
+  {
+   "path": "modes/xiyou/core/rimuru.gd.uid",
+   "change": "added",
+   "size": 20,
+   "sha256": "be8619c5d137836ec2772e98c0d9863bbcb38d04671ec5073bd071ffc833e2c7"
+  },
+  {
+   "path": "modes/xiyou/core/save_transfer.gd",
+   "change": "modified",
+   "size": 12705,
+   "sha256": "aec39eafebbd901a701a7970a9c72944e5f0659cc7bcc4768a277aeba44df9f4"
+  },
+  {
+   "path": "modes/xiyou/core/star_warehouse.gd",
+   "change": "modified",
+   "size": 16944,
+   "sha256": "d43a75030b2953ae00b4907e424b8e85fa68ecb99328d23e3c57706079152723"
+  },
+  {
+   "path": "modes/xiyou/core/state_effects.gd",
+   "change": "modified",
+   "size": 63436,
+   "sha256": "f68cd0552fcc80144a4a2d7cda8b88bbc5ed7a6176849a3a632bc65f751a7bad"
+  },
+  {
+   "path": "modes/xiyou/core/tianqi.gd",
+   "change": "modified",
+   "size": 43354,
+   "sha256": "c99b5c0847950a930f936864d3bdfb4d37e0109ee21c2c47d4740d70c40e403c"
+  },
+  {
+   "path": "modes/xiyou/core/tianqi_elements.gd",
+   "change": "modified",
+   "size": 46622,
+   "sha256": "4e627e00799197fba5ec029817ecc797cb4e9b24e9d51d9e41934c9ac2f2c9ed"
+  },
+  {
+   "path": "modes/xiyou/core/tianqi_skills.gd",
+   "change": "modified",
+   "size": 101093,
+   "sha256": "108e56ce46d270c542f3b7bb373a929da756974dadcc9c1b19e26caa0fbc7401"
+  },
+  {
+   "path": "modes/xiyou/core/tianqi_weak_affix.gd",
+   "change": "modified",
+   "size": 30140,
+   "sha256": "ce42877c330a80fed50a6d9f58f41282d56851ca2d7b01c83d03be8733acdcb8"
+  },
+  {
+   "path": "modes/xiyou/core/warehouse.gd",
+   "change": "modified",
+   "size": 8791,
+   "sha256": "1328141a476b5f1c10ba9266f6b1d4a98f6df85afceb43cf5e349699f1e0e477"
+  },
+  {
+   "path": "modes/xiyou/core/xconfig.gd",
+   "change": "modified",
+   "size": 20654,
+   "sha256": "634d7b43d7e97c6d7f29cb8ef1b9fb3f9e4e0f9748c01204e5374041ea7fcd7d"
+  },
+  {
+   "path": "modes/xiyou/core/xdb.gd",
+   "change": "modified",
+   "size": 20224,
+   "sha256": "549c5b0e8e4803e281b84e88d588cc08dd27c5eb720cacbc254a7971b3dac6fe"
+  },
+  {
+   "path": "modes/xiyou/core/xiyou_forge_books.gd",
+   "change": "added",
+   "size": 7141,
+   "sha256": "58a42e230737b2718390f1090e4aeb8fa81f5a3f69b6f297b342bd771a62c2e8"
+  },
+  {
+   "path": "modes/xiyou/core/xiyou_forge_books.gd.uid",
+   "change": "added",
+   "size": 20,
+   "sha256": "cdc2644a3d54360d78cafc93978eb8e04b4d0adbd68db3cf53f5365a71d07245"
+  },
+  {
+   "path": "modes/xiyou/core/xiyou_nerf.gd",
+   "change": "modified",
+   "size": 23856,
+   "sha256": "56d4475b7e00c1a9fbe18aca5cc3ea4a02830ca4ea608bf883ed1682e9bd5fe9"
+  },
+  {
+   "path": "modes/xiyou/core/xstate.gd",
+   "change": "modified",
+   "size": 63632,
+   "sha256": "14c58dc4e04ab6f1eb95efce9c1cc120e34331d537f45e4848fd9d04cde722b7"
+  },
+  {
+   "path": "modes/xiyou/core/xufeng.gd",
+   "change": "modified",
+   "size": 54630,
+   "sha256": "7dc5ae31508d2cb712b1cbd62033037955562733c71432cd7cc4431ec50829ab"
+  },
+  {
+   "path": "modes/xiyou/core/yunshang.gd",
+   "change": "modified",
+   "size": 79951,
+   "sha256": "2a0df3daded650645735c1ec284039d62d3585b5a8301e81d57f7e818928a66d"
+  },
+  {
+   "path": "modes/xiyou/core/yunshang_orders.gd",
+   "change": "modified",
+   "size": 30611,
+   "sha256": "04315c2d41fa10bfe4a6dba3cc5b8bb69b593e93d851278ba140e8beea183d90"
+  },
+  {
+   "path": "modes/xiyou/entry.gd",
+   "change": "modified",
+   "size": 32254,
+   "sha256": "2ece395c88019f4c09eea20016ebb08a9ee55a0729f71bc6fc5fedbd04a6b0d5"
+  },
+  {
+   "path": "modes/xiyou/honghuang_redeem.json",
+   "change": "modified",
+   "size": 298,
+   "sha256": "7802f866aed4ac28c02c8a76f09c65a27ed292700e9a5c78373f8d416fb20cd8"
+  },
+  {
+   "path": "modes/xiyou/map/lobby_corruption.gd",
+   "change": "modified",
+   "size": 123649,
+   "sha256": "c526703e34eb707d5d49403bf1a1a46400c2ac41bed93a229f60566cf0b6ab29"
+  },
+  {
+   "path": "modes/xiyou/map/lobby_stage3_adjacent.gd",
+   "change": "modified",
+   "size": 10627,
+   "sha256": "68906981778e4aa95cfed7f8db174bc0ca5124461e2c1111440e4e966511fbc7"
+  },
+  {
+   "path": "modes/xiyou/map/lobby_stage4_transform.gd",
+   "change": "added",
+   "size": 34615,
+   "sha256": "7167f7fbd72b666a9c1afc9d34db0fa2ba4865218047d45b25977186a6b5534a"
+  },
+  {
+   "path": "modes/xiyou/map/lobby_stage4_transform.gd.uid",
+   "change": "added",
+   "size": 20,
+   "sha256": "2b5c1d1361e34928c725ff2a2ac9e7dfee2b73b62dc28e82ee5752795ad6c9e4"
+  },
+  {
+   "path": "modes/xiyou/map/map_scene.gd",
+   "change": "modified",
+   "size": 128824,
+   "sha256": "b6b52980ce1aaae6ecaf91a52fb50bf4219871af58d55b889ff1ad9aed3f61d8"
+  },
+  {
+   "path": "modes/xiyou/map/mv_event.gd",
+   "change": "modified",
+   "size": 21013,
+   "sha256": "79f8c8ab53da8a513b76b26828a6073012f1a27b8f5db5790608cb5521f66558"
+  },
+  {
+   "path": "modes/xiyou/map/mv_player.gd",
+   "change": "modified",
+   "size": 15168,
+   "sha256": "85d51c522aa60bcfb497864b851d5f98ea682626d454d99ea4d50927f68883ac"
+  },
+  {
+   "path": "modes/xiyou/map/mv_script.gd",
+   "change": "modified",
+   "size": 81207,
+   "sha256": "bcfe7248b661a7dd53083b59d62d8de51f9d7e5fe7f5acaa614ba9cdd25c1395"
+  },
+  {
+   "path": "modes/xiyou/map/mv_tilemap.gd",
+   "change": "modified",
+   "size": 18847,
+   "sha256": "483e1775368431492474a9b520dda74965be0bd5b706517e4a0502e555399fff"
+  },
+  {
+   "path": "modes/xiyou/rift_alien.json",
+   "change": "modified",
+   "size": 6138,
+   "sha256": "596307bfc48cd2937f559647239afbd3b74273fe6ed1a154c4a179af10b3308e"
+  },
+  {
+   "path": "modes/xiyou/ui/forget_skill_scene.gd",
+   "change": "modified",
+   "size": 11712,
+   "sha256": "7cdf756a8ae4877f7e2c5df64d7f53bd73e1ea0de278ec2dcc2d55cb57214292"
+  },
+  {
+   "path": "modes/xiyou/ui/gear_detail.gd",
+   "change": "modified",
+   "size": 11489,
+   "sha256": "50e2eb4bff94f6b63e0f52d21bf57f8a69ef7f535734f865f21b843007503a79"
+  },
+  {
+   "path": "modes/xiyou/ui/gear_search.gd",
+   "change": "modified",
+   "size": 36182,
+   "sha256": "9f1e989395b644b2c7da5e7c1726d5a004da55986bd38c3e63df4888fb464b04"
+  },
+  {
+   "path": "modes/xiyou/ui/help_card.gd",
+   "change": "modified",
+   "size": 92085,
+   "sha256": "b94e1651fa48be30204816aa281dac2ae60a199fdf5e4bac778dbc0c30eb1664"
+  },
+  {
+   "path": "modes/xiyou/ui/item_scene.gd",
+   "change": "modified",
+   "size": 63844,
+   "sha256": "64edf233af530e643afd8129e10a9f6df4a9decd0dc17359572f90889dd5a1d6"
+  },
+  {
+   "path": "modes/xiyou/ui/map_transfer.gd",
+   "change": "modified",
+   "size": 31881,
+   "sha256": "bbd6752b8a33cefe888d9880e5dfce7e2f9376fa5e15c331cafefac1d6c850cd"
+  },
+  {
+   "path": "modes/xiyou/ui/party_status_panel.gd",
+   "change": "modified",
+   "size": 12610,
+   "sha256": "19e4bdba25df712a66fd56ec73683d5193077b7d914a7c6f0c92f60ca19876e7"
+  },
+  {
+   "path": "modes/xiyou/ui/rift4_anim.gd",
+   "change": "added",
+   "size": 141322,
+   "sha256": "cbd227729801ca7b02bbf5b6d9d70c7e5c59867636922642e5fe754fbfea6083"
+  },
+  {
+   "path": "modes/xiyou/ui/rift4_anim.gd.uid",
+   "change": "added",
+   "size": 20,
+   "sha256": "613fcb72f7a1756e7014cf87a64c23dc2fc550a5d8216e13188c7d626d081164"
+  },
+  {
+   "path": "modes/xiyou/ui/skill_help_fix.gd",
+   "change": "added",
+   "size": 10158,
+   "sha256": "4d4d213ee4772eb9dd9cd2c46e55647caaff685f86e5beab0ac85e7cd0b588d7"
+  },
+  {
+   "path": "modes/xiyou/ui/skill_help_fix.gd.uid",
+   "change": "added",
+   "size": 20,
+   "sha256": "705939315bf16c1ab9d4d1f8ae6ca45a4b5456250d5ec6bc4f65279609cd37d2"
+  },
+  {
+   "path": "modes/xiyou/ui/skill_scene.gd",
+   "change": "modified",
+   "size": 24461,
+   "sha256": "286830af44b4aea391fba1221aaca8ccd52da7fba0f08f77b5a691fece262ac8"
+  },
+  {
+   "path": "modes/xiyou/ui/skin/skin_skill_page.gd",
+   "change": "modified",
+   "size": 13331,
+   "sha256": "06494cb491535df6f153dd26ebb619313c1034147f44290a3831926b3b9f177f"
+  },
+  {
+   "path": "modes/xiyou/ui/update_page.gd",
+   "change": "modified",
+   "size": 41494,
+   "sha256": "8b4956ffb7d9ba3bbf6dcfcadcdfdf220dc843d22b2c7437aaae78fef6a0a7b0"
+  },
+  {
+   "path": "modes/xiyou/ui/xui.gd",
+   "change": "modified",
+   "size": 14236,
+   "sha256": "b0907ac0c02ca0699471c29b9657fd1cd248f7623f6994b5f762ad69d8a63f8f"
+  },
+  {
+   "path": "project.godot",
+   "change": "modified",
+   "size": 1587,
+   "sha256": "1c9b957917dbfb0389dad98f12ed377fa55caf1bc1e7c1d72ef56d9812a0ec6b"
+  }
+ ],
+ "removed": [],
+ "total": {
+  "files": 231,
+  "bytes": 13235643,
+  "removed": 0
+ },
+ "excludes": [
+  ".git/",
+  ".godot/",
+  "__pycache__/",
+  ".DS_Store",
+  "Thumbs.db",
+  "modes/xiyou/generated/oracle/*",
+  "modes/xiyou/generated/oracle_*.json",
+  "modes/xiyou/generated/manifest.json",
+  "modes/xiyou/generated/sync_stamp.json",
+  "builds/*",
+  "tests/*",
+  "*test_mode_unlock*",
+  "*test_mode_state*",
+  "modes/xiyou/tianqi_data/*",
+  "content/tianqi/*",
+  "content/gojo/*",
+  "content/ui_skin/*",
+  "modes/xiyou/ui/tianqi/*"
+ ]
+}
