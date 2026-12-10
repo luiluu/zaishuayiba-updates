@@ -1,41 +1,31 @@
 {
  "schema": 1,
  "latest": {
-  "version": "0.05.02",
-  "code": 901,
-  "date": "2026-12-09",
+  "version": "0.05.03",
+  "code": 902,
+  "date": "2026-12-10",
   "notes": [
-   "【新增】",
-   "主菜单新增「兑换码」入口，以后的兑换码都在这里输入。",
-   "挂机设置新增「叠钢模式」，专为「心之钢」与「杰作利维坦」叠层。开启后优先遭遇当前区域更易叠层的敌人，佩戴者持续施放「巨人吞噬」；该模式下不触发自动逃跑，也不产出常规掉落、经验与金币。",
-   "稀有怪物随机出现在20层喜乐天。",
-   "战斗中遇到异化怪时，血条下方会直接显示异化状态和效果，点开可看完整说明。",
    "【调整】",
-   "黄泉：施放「紫电双斩」「霆影横渡」「八雷飞渡」「赤雨·黄泉归葬」时，不再触发敌人反击。",
-   "装备相关列表里，身上穿着的装备优先排在最前面。",
-   "利姆露、徐凤年、祈求者、唐三、张无忌、黑崎一护等伙伴的技能说明补上伤害公式。",
-   "优化进入战斗和出招前的停顿。",
+   "渡鸦：专属主动技能的魔法消耗倍率最高不超过 2 倍；「渡魂鸦啄」不再消耗最大魔法比例，命中回复提高到 6% 最大魔法；「魂海刻度」新增每回合结束时随灵魂数回复魔法。",
+   "装备的品质和星级改按最高的那条算，老存档里的装备读档后自动更新。",
    "【修复】",
-   "修复了利姆露释放技能时的卡顿问题。",
-   "奈叶进阶后进入战斗时的卡顿。",
-   "老存档里的徐凤年缺少「专武·特效吸取」技能，读档后自动补上。",
-   "部分首领战没有显示血条。"
+   "李逍遥多段攻击时的卡顿。"
   ]
  },
  "bases": {
   "894": {
    "patch": {
-    "code": 901,
-    "size": 9684020,
-    "sha256": "75fa5e831ba9428b0dd8a8fd45cefc5dc1da0c953ba385b87e3a3bf6a512adf9",
+    "code": 902,
+    "size": 9719236,
+    "sha256": "ba9992e623e972840d1d532f60a43c8fcb808ffacaf1573e52340729a5c8eda5",
     "urls": [
-     "https://gitee.com/kyoluu/play-again_-xiyou_-kyo/raw/338975cae54840598feae5d2001139a0e276ca07/godot2/patch_894_901.pck",
-     "https://gh-proxy.com/https://raw.githubusercontent.com/luiluu/zaishuayiba-updates/82000fe0dcd66bfbda1ff92c5d3aa0522f7731e9/godot2/patch_894_901.pck",
-     "https://cdn.jsdelivr.net/gh/luiluu/zaishuayiba-updates@82000fe0dcd66bfbda1ff92c5d3aa0522f7731e9/godot2/patch_894_901.pck",
-     "https://gcore.jsdelivr.net/gh/luiluu/zaishuayiba-updates@82000fe0dcd66bfbda1ff92c5d3aa0522f7731e9/godot2/patch_894_901.pck",
-     "https://fastly.jsdelivr.net/gh/luiluu/zaishuayiba-updates@82000fe0dcd66bfbda1ff92c5d3aa0522f7731e9/godot2/patch_894_901.pck",
-     "https://testingcf.jsdelivr.net/gh/luiluu/zaishuayiba-updates@82000fe0dcd66bfbda1ff92c5d3aa0522f7731e9/godot2/patch_894_901.pck",
-     "https://raw.githubusercontent.com/luiluu/zaishuayiba-updates/82000fe0dcd66bfbda1ff92c5d3aa0522f7731e9/godot2/patch_894_901.pck"
+     "https://gitee.com/kyoluu/play-again_-xiyou_-kyo/raw/47dc99ee3694a68d61cabaf87284e2b3e908c983/godot2/patch_894_902.pck",
+     "https://gh-proxy.com/https://raw.githubusercontent.com/luiluu/zaishuayiba-updates/ec0ea8c779f48ba5f49b2e153ac3312db21c2265/godot2/patch_894_902.pck",
+     "https://cdn.jsdelivr.net/gh/luiluu/zaishuayiba-updates@ec0ea8c779f48ba5f49b2e153ac3312db21c2265/godot2/patch_894_902.pck",
+     "https://gcore.jsdelivr.net/gh/luiluu/zaishuayiba-updates@ec0ea8c779f48ba5f49b2e153ac3312db21c2265/godot2/patch_894_902.pck",
+     "https://fastly.jsdelivr.net/gh/luiluu/zaishuayiba-updates@ec0ea8c779f48ba5f49b2e153ac3312db21c2265/godot2/patch_894_902.pck",
+     "https://testingcf.jsdelivr.net/gh/luiluu/zaishuayiba-updates@ec0ea8c779f48ba5f49b2e153ac3312db21c2265/godot2/patch_894_902.pck",
+     "https://raw.githubusercontent.com/luiluu/zaishuayiba-updates/ec0ea8c779f48ba5f49b2e153ac3312db21c2265/godot2/patch_894_902.pck"
     ]
    }
   }
