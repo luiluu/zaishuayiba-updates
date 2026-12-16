@@ -1,31 +1,42 @@
 {
  "schema": 1,
  "latest": {
-  "version": "0.05.03",
-  "code": 902,
-  "date": "2026-12-10",
+  "version": "0.06.01",
+  "code": 903,
+  "date": "2026-12-16",
   "notes": [
+   "【圣诞活动】12 月 20 日 ～ 1 月 3 日",
+   "大厅长出了一棵诡异的圣诞树。树根是活动副本，掉落热红酒；树顶是特殊挑战，有几率掉落圣诞坐骑。两处都分三档，首领强度随存档难度提升，打完可以原地再战。",
+   "12 月 24 日，圣诞老人来到大厅，送上见面礼，并开设圣诞商店，可以用热红酒兑换天灾圣诞树、圣诞老人套装和多件节日饰品。",
+   "12 月 24 日 23:30 ～ 25 日 00:30 期间开着游戏，会收到一只圣诞老人的红袜子：可以像专武一样吸取装备特效，每场战斗还会替队员挡下一次致命伤。它不能作为其他专武吸取特效的材料。",
+   "树顶掉落四种圣诞坐骑：凛冬巨型雪橇犬、圣冬麋鹿、圣冬麋鹿王、圣诞老人的雪橇。圣冬麋鹿王和圣诞老人的雪橇只在天灾或洪荒难度下的第三档掉落，两只可以在圣诞老人处合成「圣冬雪夜灵影」：带全队先手，并附带三条随机混沌神话特效。",
+   "活动装备全职业可穿，可以存入星级仓库，供其他存档取用（见面礼赠送的那件除外）；不能喂养法宝或出售；圣诞老人之影和坐骑不受难度适应的限制。",
+   "新增 9 项圣诞成就和 4 个称号：守岁人、凛冬之主、圣夜驭者、圣诞老人的熟客。",
+   "1 月 3 日活动结束，圣诞树枯萎成残树，圣诞老人再留 3 天只做兑换；获得的装备、坐骑和称号永久保留。",
    "【调整】",
-   "渡鸦：专属主动技能的魔法消耗倍率最高不超过 2 倍；「渡魂鸦啄」不再消耗最大魔法比例，命中回复提高到 6% 最大魔法；「魂海刻度」新增每回合结束时随灵魂数回复魔法。",
-   "装备的品质和星级改按最高的那条算，老存档里的装备读档后自动更新。",
+   "星级仓库新增按部位和品质筛选、排序、按名称搜索，并支持一次存取多件。",
+   "专武吸取特效时，混沌神话特效最多保留一条；已经吸取了多条的专武不受影响。",
+   "伤害、生命、金币等数值达到百万后，默认改用科学计数法显示（如 1.23×10¹²），可在「设置 → 大数显示」切回中文单位。",
    "【修复】",
-   "李逍遥多段攻击时的卡顿。"
+   "非天的「剑唯一」段数多时，放招明显加快，不再一卡一卡。",
+   "妖族队伍出手前的停顿缩短，自动战斗选招也更快。",
+   "挂机叠钢时，敌人一多就卡顿的问题。"
   ]
  },
  "bases": {
   "894": {
    "patch": {
-    "code": 902,
-    "size": 9719236,
-    "sha256": "ba9992e623e972840d1d532f60a43c8fcb808ffacaf1573e52340729a5c8eda5",
+    "code": 903,
+    "size": 10938268,
+    "sha256": "d82fc918074a5a225c51644f8dadf6144199e79ee5023d417d8e0ef1209eb52e",
     "urls": [
-     "https://gitee.com/kyoluu/play-again_-xiyou_-kyo/raw/47dc99ee3694a68d61cabaf87284e2b3e908c983/godot2/patch_894_902.pck",
-     "https://gh-proxy.com/https://raw.githubusercontent.com/luiluu/zaishuayiba-updates/ec0ea8c779f48ba5f49b2e153ac3312db21c2265/godot2/patch_894_902.pck",
-     "https://cdn.jsdelivr.net/gh/luiluu/zaishuayiba-updates@ec0ea8c779f48ba5f49b2e153ac3312db21c2265/godot2/patch_894_902.pck",
-     "https://gcore.jsdelivr.net/gh/luiluu/zaishuayiba-updates@ec0ea8c779f48ba5f49b2e153ac3312db21c2265/godot2/patch_894_902.pck",
-     "https://fastly.jsdelivr.net/gh/luiluu/zaishuayiba-updates@ec0ea8c779f48ba5f49b2e153ac3312db21c2265/godot2/patch_894_902.pck",
-     "https://testingcf.jsdelivr.net/gh/luiluu/zaishuayiba-updates@ec0ea8c779f48ba5f49b2e153ac3312db21c2265/godot2/patch_894_902.pck",
-     "https://raw.githubusercontent.com/luiluu/zaishuayiba-updates/ec0ea8c779f48ba5f49b2e153ac3312db21c2265/godot2/patch_894_902.pck"
+     "https://gitee.com/kyoluu/play-again_-xiyou_-kyo/raw/539f1c041a99251836503f26a174ec1cc0069403/godot2/patch_894_903.pck",
+     "https://gh-proxy.com/https://raw.githubusercontent.com/luiluu/zaishuayiba-updates/02a18663ef63e012db07832610026333fcad591f/godot2/patch_894_903.pck",
+     "https://cdn.jsdelivr.net/gh/luiluu/zaishuayiba-updates@02a18663ef63e012db07832610026333fcad591f/godot2/patch_894_903.pck",
+     "https://gcore.jsdelivr.net/gh/luiluu/zaishuayiba-updates@02a18663ef63e012db07832610026333fcad591f/godot2/patch_894_903.pck",
+     "https://fastly.jsdelivr.net/gh/luiluu/zaishuayiba-updates@02a18663ef63e012db07832610026333fcad591f/godot2/patch_894_903.pck",
+     "https://testingcf.jsdelivr.net/gh/luiluu/zaishuayiba-updates@02a18663ef63e012db07832610026333fcad591f/godot2/patch_894_903.pck",
+     "https://raw.githubusercontent.com/luiluu/zaishuayiba-updates/02a18663ef63e012db07832610026333fcad591f/godot2/patch_894_903.pck"
     ]
    }
   }
