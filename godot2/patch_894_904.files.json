@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "kind": "xiyou-patch-files",
- "version": "0.903",
- "code": 903,
+ "version": "0.904",
+ "code": 904,
  "base_code": 894,
  "min_base": 894,
- "date": "2026-12-16",
+ "date": "2026-12-18",
  "files": [
   {
    "path": "addons/xiyou_export/android_src/.gradle/8.11.1/checksums/checksums.lock",
@@ -1301,7 +1301,7 @@
    "path": "content/build_info.json",
    "change": "modified",
    "size": 140,
-   "sha256": "7aa371caae2f8993ccc00385bae5d9745b0825c254c2c5d8b87c508df3748da1"
+   "sha256": "8435daaa5f7c6027247ef92e50279ebe2bc285b576b2c8bfeb3ec77e12ec9927"
   },
   {
    "path": "content/lobby/adjacent_stage4/Map018_foreground.png",
@@ -2306,6 +2306,12 @@
    "sha256": "1c578e126012c41c9d7127b0575cf6a8d637987196320c4483d3a22e14e5614e"
   },
   {
+   "path": "core/update_install.gd",
+   "change": "modified",
+   "size": 16438,
+   "sha256": "8acca2a6c2c76fdc1f00855d413a196cde15d36ea217005da1b2f1b1dfb4233a"
+  },
+  {
    "path": "core/window_fit.gd",
    "change": "modified",
    "size": 2779,
@@ -2324,10 +2330,16 @@
    "sha256": "98393291aaed39d6d90a7c30f8a75bd74c6ffae0957691e9d4a496c2ee64b17b"
   },
   {
+   "path": "modes/xiyou/battle/battle_event_runner.gd",
+   "change": "modified",
+   "size": 30349,
+   "sha256": "098f123757998966271afada40bda936f3f018550ab01350e2a8a4e735b3feaa"
+  },
+  {
    "path": "modes/xiyou/battle/battle_logic.gd",
    "change": "modified",
-   "size": 265638,
-   "sha256": "ce8a83498ce9e926191d92f7d0488e947c8794b974f0804f8fe4e8bd0a69e4b2"
+   "size": 266388,
+   "sha256": "db76f71023de1aa9023fda7e3f4eddb5749c5c562c39c82404b898a71d37d8e2"
   },
   {
    "path": "modes/xiyou/battle/battle_perf.gd",
@@ -2344,8 +2356,8 @@
   {
    "path": "modes/xiyou/battle/battle_scene.gd",
    "change": "modified",
-   "size": 173840,
-   "sha256": "19d813cdd127f5f86f8f3126b5286c26cb9e7d33b7d666f6cecd48c1bb23f698"
+   "size": 174310,
+   "sha256": "cbd60ee4122ef9f50c8cb128d46cc4dcfd70c5b6206a67d92c44ee1cbea0811c"
   },
   {
    "path": "modes/xiyou/battle/boss_hp_bar.gd",
@@ -2376,6 +2388,12 @@
    "change": "modified",
    "size": 20206,
    "sha256": "38ab8ea0e4531e2676435108623c16eb32bf8198984ac2db40129661ada0c3f4"
+  },
+  {
+   "path": "modes/xiyou/battle/drop_popup.gd",
+   "change": "modified",
+   "size": 12978,
+   "sha256": "5142e36e44edc10a1d837033788798c6b215b0c1b9d025afbd4e5b257885b0be"
   },
   {
    "path": "modes/xiyou/battle/rift_alien_status_ui.gd",
@@ -2494,8 +2512,8 @@
   {
    "path": "modes/xiyou/core/casino_batch.gd",
    "change": "modified",
-   "size": 10434,
-   "sha256": "89d534f085428de8356ed0a99f269a55b5d5c1839f788208a6c38667371971fc"
+   "size": 10563,
+   "sha256": "d68168681cb688fbf106c81a272a440d5b2d385e93c2a690194acf2c9ea5a1fc"
   },
   {
    "path": "modes/xiyou/core/crafting.gd",
@@ -2668,8 +2686,8 @@
   {
    "path": "modes/xiyou/core/item_marks.gd",
    "change": "modified",
-   "size": 42243,
-   "sha256": "5156335b6bb35496790886373cd3bed457dc6821bf2d181492094777405e697e"
+   "size": 43211,
+   "sha256": "9e0f506ae90998f018e1769328c7bf7070ab98d71cb2a05723b38319d460bc80"
   },
   {
    "path": "modes/xiyou/core/lead_actor.gd",
@@ -2800,8 +2818,8 @@
   {
    "path": "modes/xiyou/core/star_warehouse.gd",
    "change": "modified",
-   "size": 38018,
-   "sha256": "a881ab8e1a889cd6f723862be5564681153e3eadfe825a10156316488c9f43b4"
+   "size": 38660,
+   "sha256": "27102281a6321a92b94bf64da0bf6d725f4bc279629ef36b0584911c44f44e02"
   },
   {
    "path": "modes/xiyou/core/state_effects.gd",
@@ -2864,6 +2882,12 @@
    "sha256": "7f33a1f368f108022745627d347fc2497c44ac43001e9ea0e4f46f700f026408"
   },
   {
+   "path": "modes/xiyou/core/treasure_batch.gd",
+   "change": "modified",
+   "size": 7548,
+   "sha256": "e1b55652c2389baf8f4de0843a6f83414f1083062b282a5484a89fd308134483"
+  },
+  {
    "path": "modes/xiyou/core/tusu.gd",
    "change": "modified",
    "size": 57175,
@@ -2878,14 +2902,14 @@
   {
    "path": "modes/xiyou/core/xconfig.gd",
    "change": "modified",
-   "size": 20758,
-   "sha256": "98e73feb817bf07169d82883869868cf9445b50e9e7b85983078637bbf0f4e2c"
+   "size": 21497,
+   "sha256": "4abc3a50c117d87c1b33a925b822aec23a0ac9c0df6685e21041b9035955fae0"
   },
   {
    "path": "modes/xiyou/core/xconfig_transfer.gd",
    "change": "modified",
-   "size": 11804,
-   "sha256": "ef8495aefa706823721148c4c5006b56a5ae4f398181d8d72197ade714b8fc51"
+   "size": 11822,
+   "sha256": "79239ce13fd97efa0d44c2845258eced65fab065e84cafc75054d7c002d3bdee"
   },
   {
    "path": "modes/xiyou/core/xdb.gd",
@@ -2950,8 +2974,8 @@
   {
    "path": "modes/xiyou/core/xmas_clock.gd",
    "change": "added",
-   "size": 41893,
-   "sha256": "dd405e97a2e75c5f69290d0262febb09e3d4af6ef52630fc4aa842cbdcb0f784"
+   "size": 47790,
+   "sha256": "f0db524e67ed333f7ad7385700e116f7d30faddbc46ed053632eccce06f4d6e4"
   },
   {
    "path": "modes/xiyou/core/xmas_clock.gd.uid",
@@ -2962,8 +2986,8 @@
   {
    "path": "modes/xiyou/core/xmas_gear.gd",
    "change": "added",
-   "size": 30607,
-   "sha256": "119706fab6e11b1985f5f7214c92f78b448eb6011002bb4f7c0e03db697982e0"
+   "size": 47106,
+   "sha256": "67ea5e268549db659138b982230b3c86b3dba7ce18675d0126f77fb26a6a12b8"
   },
   {
    "path": "modes/xiyou/core/xmas_gear.gd.uid",
@@ -3022,8 +3046,8 @@
   {
    "path": "modes/xiyou/core/xmas_shop.gd",
    "change": "added",
-   "size": 36907,
-   "sha256": "737424e029eef0bd96889bc0a12a5a8bdbdb518ebb65a198a13e22e9e243f235"
+   "size": 37670,
+   "sha256": "8cf9b8b14967f0ca51cc5bbe9feb7d7daf8f6c881254de95bdd6080808e2919a"
   },
   {
    "path": "modes/xiyou/core/xmas_shop.gd.uid",
@@ -3058,8 +3082,8 @@
   {
    "path": "modes/xiyou/core/xmas_trial.gd",
    "change": "added",
-   "size": 21437,
-   "sha256": "57b48bb17da805a7c88366080e0e20e2b75e42630505f543a6b0556fc0817139"
+   "size": 24280,
+   "sha256": "eef04a506113c8e53e832eb299efc9ba675a640d331f8cb8481066296f213ec6"
   },
   {
    "path": "modes/xiyou/core/xmas_trial.gd.uid",
@@ -3076,8 +3100,8 @@
   {
    "path": "modes/xiyou/core/xstate.gd",
    "change": "modified",
-   "size": 64835,
-   "sha256": "7261ea9c1ca6ff7ff2773deed114b8fb0801b6521085f2a53ff081e4aeec61a4"
+   "size": 65010,
+   "sha256": "7985b05211751e077607cd9b5bdb974478f53c08942bf18327196d41139b8545"
   },
   {
    "path": "modes/xiyou/core/xuan_battle.gd",
@@ -3106,8 +3130,20 @@
   {
    "path": "modes/xiyou/core/yunshang_orders.gd",
    "change": "modified",
-   "size": 30611,
-   "sha256": "04315c2d41fa10bfe4a6dba3cc5b8bb69b593e93d851278ba140e8beea183d90"
+   "size": 37693,
+   "sha256": "9e90ad0e35304dbdab2d7faa7ff03502c31c57bbab1f272da8541c1594ffaff7"
+  },
+  {
+   "path": "modes/xiyou/core/zhenqi.gd",
+   "change": "modified",
+   "size": 67803,
+   "sha256": "d46a863c05e38a512d9f0e804096fe50bc94d46f02fd63d12081bb53b7aebbcc"
+  },
+  {
+   "path": "modes/xiyou/drop_fx_rules.json",
+   "change": "added",
+   "size": 2522,
+   "sha256": "a72182fe5980386e3068ebdf502c318726bbd7d072061bb107639e46f89865e3"
   },
   {
    "path": "modes/xiyou/entry.gd",
@@ -3218,6 +3254,18 @@
    "sha256": "66040b675d52025a7b54101656545dbb43c63437e577bfb4c8453d04d9f1cc4c"
   },
   {
+   "path": "modes/xiyou/ui/drop_fx.gd",
+   "change": "added",
+   "size": 107704,
+   "sha256": "b3c26f69cd215bc4b097125f3010bcc79f22de3d8cd02fed65ce211465a45877"
+  },
+  {
+   "path": "modes/xiyou/ui/drop_fx.gd.uid",
+   "change": "added",
+   "size": 20,
+   "sha256": "3720137efec79222ee787ca201ec77ba14a797269108e20e7256877855596963"
+  },
+  {
    "path": "modes/xiyou/ui/enemy_book.gd",
    "change": "modified",
    "size": 27106,
@@ -3262,14 +3310,14 @@
   {
    "path": "modes/xiyou/ui/help_card.gd",
    "change": "modified",
-   "size": 93931,
-   "sha256": "61efcb90988ea5aa73911cfbb4f0c637f5d72240863bd65d3b90606bcce54bff"
+   "size": 94089,
+   "sha256": "209d058a567c9020697e29eb9ce21e13c52f7097e0e1c9e6f44f5df9d5f8e73d"
   },
   {
    "path": "modes/xiyou/ui/item_scene.gd",
    "change": "modified",
-   "size": 64576,
-   "sha256": "105e777419f51cb7fa667dd2797478f5e803cacc48e58b0b4aa626f64e42bc2c"
+   "size": 64906,
+   "sha256": "9a4fdcfde111f6011d38c46f70e1c17d0aa7e7c1c1da184f76d4ff54329097cd"
   },
   {
    "path": "modes/xiyou/ui/item_status_painter.gd",
@@ -3304,8 +3352,8 @@
   {
    "path": "modes/xiyou/ui/options_scene.gd",
    "change": "modified",
-   "size": 26881,
-   "sha256": "7851a9a06a5fc5f3174b5d77a2ef6f417ff958f3b6c06a9d8136b6ba51b643ac"
+   "size": 27698,
+   "sha256": "2a968e87da46f97fb443b77227c8858b597f91909723f090f30a93131f0693e9"
   },
   {
    "path": "modes/xiyou/ui/party_scene.gd",
@@ -3352,8 +3400,8 @@
   {
    "path": "modes/xiyou/ui/shop.gd",
    "change": "modified",
-   "size": 60602,
-   "sha256": "da030562dc86b921925d81d281bbd5fc9adc10642f5d22bfc6232279fbc1e22a"
+   "size": 63140,
+   "sha256": "687911925b3d53aa3aafdc52c71acf5a89b80d2520be0b05af17a28048b8a89f"
   },
   {
    "path": "modes/xiyou/ui/skill_help_fix.gd",
@@ -3378,6 +3426,30 @@
    "change": "modified",
    "size": 26293,
    "sha256": "1b5901dfa68eaeed1de746520083be3e5fa4eae9869743c773909fb61a1f6bfd"
+  },
+  {
+   "path": "modes/xiyou/ui/skin/skin_equip_page.gd",
+   "change": "modified",
+   "size": 39451,
+   "sha256": "11cac8720241c30d55f74f5f683e36765f4c55260e1a0b4654f788e36377bca0"
+  },
+  {
+   "path": "modes/xiyou/ui/skin/skin_list.gd",
+   "change": "modified",
+   "size": 28339,
+   "sha256": "32dce8ab13eb79ebf75a60b74d6c3bdb3fe428019fac7fdf07d9f63c3e8c98ba"
+  },
+  {
+   "path": "modes/xiyou/ui/skin/skin_options_page.gd",
+   "change": "modified",
+   "size": 13513,
+   "sha256": "6d915cbcab22444171309fa4bfa7d6b4f0faa3ccdc09747e98858cb75b5ab4de"
+  },
+  {
+   "path": "modes/xiyou/ui/skin/skin_shop_page.gd",
+   "change": "modified",
+   "size": 38533,
+   "sha256": "b59cecc04c4186f7704fc26ec05b675e0528baea408658c502b1bc609f75d589"
   },
   {
    "path": "modes/xiyou/ui/skin/skin_skill_page.gd",
@@ -3455,15 +3527,15 @@
    "path": "project.godot",
    "change": "modified",
    "size": 1587,
-   "sha256": "3bc86b87f7f7109b34f7be1ad9a0c85b73367793a1637cf18747dcc2b9bb25fe"
+   "sha256": "a5a3500b87c6fd17507f8c219ebb05d598300fe2c32c1daebbd8c71c04f319d1"
   }
  ],
  "removed": [
   "modes/xiyou/honghuang_redeem.json"
  ],
  "total": {
-  "files": 575,
-  "bytes": 232507856,
+  "files": 587,
+  "bytes": 232913872,
   "removed": 1
  },
  "excludes": [
